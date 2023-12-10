@@ -60,9 +60,11 @@ Rede 2 (Classe B): foram configurados para a rede 172.16.0.1/16, com os IPs de 1
 Rede 3 (Classe C): foram configurados para a rede 192.168.0.1/24, com os IPs de 192.168.0.1 a 192.168.0.5:
 ![Captura de tela 2023-12-10 204213](https://github.com/joanacristinacs/Cisco-Packet-Tracer/assets/114433945/c57b1779-e9a1-400c-94e3-9cfc1f98f48e)
 
+Para estabelecer a interconexão entre as três redes, empregamos um roteador, designado para atuar como gateway central. Cada rede é vinculada ao roteador por meio de portas específicas, seguindo a configuração detalhada a seguir
 
-
-
+* Roteador para a rede de classe A:
+* Roteador para a rede de classe B:
+* Roteador para a rede de classe C:
 
 
 
