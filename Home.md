@@ -14,7 +14,54 @@
 
 </div>
 
+# INTRODUÇÃO
+Este repositório destaca o projeto de simulação de rede desenvolvido como componente da disciplina de Redes de Computadores I, pertencente ao curso de Ciência da Computação no Instituto Federal do Maranhão. Sob a orientação do professor Paulo Henrique S. Barbosa, o propósito fundamental deste projeto é proporcionar uma abordagem prática na configuração e administração de uma infraestrutura de rede. A utilização da ferramenta Cisco Packet Tracer oferece uma plataforma robusta para aplicação e consolidação dos conhecimentos adquiridos durante o curso, permitindo uma imersão eficaz nos conceitos fundamentais de Redes de Computadores I.
 
+# 1° Parte
+Na Empresa EHNOS, o proprietário quer que todos os computadores da empresa estejam conectados em rede com internet. Diante de problema, contratou você que é o responsável por tecnologia para organizar e montar toda a rede!
+
+O proprietário disse em uma conversa com você que são 25 computadores. E ele pergunta a você o que é preciso para que ele possa montar toda a rede e também confirmou que quer todo o desenho (layout) de como vai ficar toda a estrutura e ele também quer uma rede rápida para transferir muitos arquivos.
+
+### Notas importantes que devem ser tomadas:
+* Quais os equipamentos necessários?
+* Qual o tipo de cabo que deve ser usado para este tipo de rede?
+* Qual sistema operacional as máquinas utilizarão?
+* Qual a configuração de rede que cada máquina deve possuir?
+
+### Instruções
+1. A rede deverá ter endereços LAN das três classes: 
+* Rede 1 – 10 computadores, Classe A; 
+* Rede 2 – 10 computadores, Classe B; 
+* Rede 3 – 5 computadores, Classe C.
+2. Interligar cada rede com 2 HUB's e 3 Switch's;
+3. Realizar os testes de Ping entre todos os computadores e descrever os resultados (Resposta ou Tempo Esgotado).
+4. Entre em modo simulação, realize os testes de Ping entre todos os computadores e descrever os resultados.
+
+## Requisitos da Rede
+* 25 PCs Windows com uma placa de rede para conexão Gigabit Ethernet; 
+* 3 Switches com no mínimo 10 portas para conexão Gigabit Ethernet;
+* 3 Hubs com no mínimo 4 portas para conexão Gigabit Ethernet;
+* 1 Roteador com no mínimo três placas de rede para conexão Gigabit Ethernet e uma placa para conexão fibra óptica.
+
+
+
+
+
+
+
+# 2° Parte
+Na Empresa EHNOS, o proprietário “É o cara” gostou muito do seu trabalho e toda a rede está funcionando perfeitamente! A empresa cresceu tanto que agora tem FILIAIS! E NOVAMENTE o proprietário quer contar com você para ampliar a rede!!!
+
+A empresa agora conta com um novo prédio que agora é uma filial! E ele pediu para você que quer uma nova rede no segundo prédio com novamente 25 computadores.
+
+Ele confia no seu trabalho, e quer comunicação total entre os dois prédios! Ou seja, você deve colocar todas as duas redes comunicando uma com a outra. Ele é ambicioso e quer os dois prédios com internet! Compartilhando arquivos! E dois ambientes para reuniões com roteadores sem fio.
+
+### Instruções
+1. Mais 20 computadores, sendo 1 com serviço de endereços automáticos para esta nova rede, e mais 2 roteadores WiFi.
+2. Dos 20 computadores, 15 são computadores e 5 são por Wifi (notebooks). 
+3. Dos 20 computadores, 15 com IP Classe A, e 5 com WiFi classe B.
+4. Realizar os testes de Ping entre todos os novos computadores e descrever os resultados (Resposta ou Tempo Esgotado).
+5. Entre em modo simulação, realize os testes de Ping entre todos os novos computadores e descrever os resultados.
 
 
 
