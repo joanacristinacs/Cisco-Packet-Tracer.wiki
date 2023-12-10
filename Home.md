@@ -51,9 +51,13 @@ A estrutura da rede foi concebida seguindo o paradigma do modelo estrela, em que
 
 ![Captura de tela 2023-12-10 202556](https://github.com/joanacristinacs/Cisco-Packet-Tracer/assets/114433945/578e1495-17b6-446b-9f13-4792e46399d2)
 
+Rede 1 (Classe A): foram configurados para a rede 10.0.0.1/8, com os IPs de 10.0.0.1 a 10.0.0.10:
+
+ 
+Rede 2 (Classe B): foram configurados para a rede 172.16.0.1/16, com os IPs de 172.16.0.1 a 172.16.0.10:
 
 
-
+Rede 3 (Classe C): foram configurados para a rede 192.168.0.1/24, com os IPs de 192.168.0.1 a 192.168.0.5:
 
 
 
