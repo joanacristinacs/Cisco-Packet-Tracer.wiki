@@ -43,11 +43,11 @@ O proprietário disse em uma conversa com você que são 25 computadores. E ele 
 * 3 Hubs com no mínimo 4 portas para conexão Gigabit Ethernet;
 * 1 Roteador com no mínimo três placas de rede para conexão Gigabit Ethernet e uma placa para conexão fibra óptica.
 
+Os dispositivos na rede foram selecionados.
+![Captura de tela 2023-12-10 201254](https://github.com/joanacristinacs/Cisco-Packet-Tracer/assets/114433945/b53a44f8-0ee0-4c34-afe9-c818f1149ec6)
 
-
-
-
-
+## Configuração dos Dispositivos
+A estrutura da rede foi concebida seguindo o paradigma do modelo estrela, em que os switches desempenharam o papel centralizador em cada conjunto de classes. Os dispositivos foram meticulosamente organizados e conectados por meio de cabos diretos, promovendo uma arquitetura eficiente para a comunicação e interação entre os elementos da rede.
 
 # 2° Parte
 Na Empresa EHNOS, o proprietário “É o cara” gostou muito do seu trabalho e toda a rede está funcionando perfeitamente! A empresa cresceu tanto que agora tem FILIAIS! E NOVAMENTE o proprietário quer contar com você para ampliar a rede!!!
