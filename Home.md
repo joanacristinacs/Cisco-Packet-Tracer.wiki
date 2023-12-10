@@ -49,6 +49,28 @@ Os dispositivos na rede foram selecionados.
 ## Configuração dos Dispositivos
 A estrutura da rede foi concebida seguindo o paradigma do modelo estrela, em que os switches desempenharam o papel centralizador em cada conjunto de classes. Os dispositivos foram meticulosamente organizados e conectados por meio de cabos diretos, promovendo uma arquitetura eficiente para a comunicação e interação entre os elementos da rede.
 
+![Captura de tela 2023-12-10 202556](https://github.com/joanacristinacs/Cisco-Packet-Tracer/assets/114433945/578e1495-17b6-446b-9f13-4792e46399d2)
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 # 2° Parte
 Na Empresa EHNOS, o proprietário “É o cara” gostou muito do seu trabalho e toda a rede está funcionando perfeitamente! A empresa cresceu tanto que agora tem FILIAIS! E NOVAMENTE o proprietário quer contar com você para ampliar a rede!!!
 
