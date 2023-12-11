@@ -143,6 +143,7 @@ PC'S (Classe B): foram configurados para a rede SALA I - 172.16.0.25/20 e SALA I
 
 ![Captura de tela 2023-12-11 153748](https://github.com/joanacristinacs/Cisco-Packet-Tracer/assets/114433945/07b4a2b3-7e35-45f7-b02e-5b1b4e3fb6d4)
 
+* Configurando a rede wi-fi
 ![Captura de tela 2023-12-11 153856](https://github.com/joanacristinacs/Cisco-Packet-Tracer/assets/114433945/7ece09ea-9548-4c42-93ea-5fcfaaf5ddcf)
 
 ![Captura de tela 2023-12-11 153905](https://github.com/joanacristinacs/Cisco-Packet-Tracer/assets/114433945/98b47007-23bb-442a-aa24-081a59589af9)
