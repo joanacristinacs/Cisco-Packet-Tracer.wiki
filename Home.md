@@ -165,3 +165,9 @@ Para viabilizar a comunicação entre a matriz e a filial, é necessário inclui
 ![Captura de tela 2023-12-11 161318](https://github.com/joanacristinacs/Cisco-Packet-Tracer/assets/114433945/ed6c22cb-a3a5-4828-850e-923828e328a9)
 ![Captura de tela 2023-12-11 161343](https://github.com/joanacristinacs/Cisco-Packet-Tracer/assets/114433945/d547fbb5-670c-4100-84e1-9aacbe87cd17)
 
+## TESTES
+
+Similarmente à fase inicial deste projeto, empregou-se o comando 'ping' para avaliar a conectividade entre os computadores, assim como o modo de simulação do Packet Tracer. A máquina com o endereço IP 20.0.0.3 - do Prédio 2 foi utilizada para verificar a conexão com as máquinas na rede da filial e com um computador no edifício principal. 
+
+Os resultados desses testes estão apresentados a seguir:
+
