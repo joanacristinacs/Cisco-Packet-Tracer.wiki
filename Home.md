@@ -103,7 +103,6 @@ O tempo médio de resposta permaneceu baixo, indicando uma comunicação rápida
 O desempenho, de maneira geral, demonstrou consistência, confirmando em todos os testes que a configuração da topologia de rede está correta, assim como a implementação adequada dos endereços IP e das configurações de roteamento.
 
 
-
 # 2° Parte
 Na Empresa EHNOS, o proprietário “É o cara” gostou muito do seu trabalho e toda a rede está funcionando perfeitamente! A empresa cresceu tanto que agora tem FILIAIS! E NOVAMENTE o proprietário quer contar com você para ampliar a rede!!!
 
@@ -171,3 +170,6 @@ Similarmente à fase inicial deste projeto, empregou-se o comando 'ping' para av
 
 Os resultados desses testes estão apresentados a seguir:
 
+## Descrição dos resultados
+
+# Conclusão final
