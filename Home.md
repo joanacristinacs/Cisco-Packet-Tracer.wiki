@@ -149,3 +149,12 @@ PC'S (Classe B): foram configurados para a rede SALA I - 172.16.0.25/20 e SALA I
 ![Captura de tela 2023-12-11 153905](https://github.com/joanacristinacs/Cisco-Packet-Tracer/assets/114433945/98b47007-23bb-442a-aa24-081a59589af9)
 
 ![Captura de tela 2023-12-11 153934](https://github.com/joanacristinacs/Cisco-Packet-Tracer/assets/114433945/a3c6ec5e-8e31-4228-8ff9-87846e28e01b)
+
+Para estabelecer a interconexão entre as três redes, empregou-se um roteador designado para funcionar como gateway. Cada rede está vinculada a uma porta específica no roteador.
+
+
+
+
+
+
+
