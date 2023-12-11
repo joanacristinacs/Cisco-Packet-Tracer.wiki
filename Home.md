@@ -172,7 +172,7 @@ Os resultados desses testes estão apresentados a seguir:
 ![Captura de tela 2023-12-11 170501](https://github.com/joanacristinacs/Cisco-Packet-Tracer/assets/114433945/6c128fa8-8e19-4c11-8871-0329a5d22c81)
 ![Captura de tela 2023-12-11 170522](https://github.com/joanacristinacs/Cisco-Packet-Tracer/assets/114433945/7f93f026-6367-4cb1-b64b-f0e21e248279)
 ![Captura de tela 2023-12-11 170539](https://github.com/joanacristinacs/Cisco-Packet-Tracer/assets/114433945/497748e4-6e0a-4029-b45c-271e1e8329ef)
-![Captura de tela 2023-12-11 170552](https://github.com/joanacristinacs/Cisco-Packet-Tracer/assets/114433945/840ce7ac-3cca-4b71-b43d-b1ceb3181c7c)
+![Captura de tela 2023-12-11 170552](https://github.com/joanacristinacs/Cisco-Packet-Tracer/assets/114433945/7c9e520f-36bd-4d54-8387-8f7cfc6a5ee3)
 
 * LAPTOPS (classe B)
 
@@ -188,8 +188,19 @@ https://github.com/joanacristinacs/Cisco-Packet-Tracer/assets/114433945/ce6b684f
 https://github.com/joanacristinacs/Cisco-Packet-Tracer/assets/114433945/92bf8898-859f-4612-a374-6980ca6aeafe
 
 ## Descrição dos resultados
+A avaliação dos resultados dos testes de ping no segundo prédio revelou a eficácia da rede, embora tenha sido notada uma incidência de perda de dados.
+
+O tempo médio de resposta permaneceu baixo, indicando uma comunicação estável entre os dispositivos. 
+
+O desempenho, de forma geral, mostrou consistência, confirmando em todas as análises que a configuração da topologia de rede está correta, assim como a implementação adequada dos endereços IP.
 
 # Conclusão final
+o projeto de redes no Packet Tracer revelou um desempenho geral satisfatório na configuração das duas redes. Observou-se uma eficácia notável, com pouca perda de dados e tempos de resposta consistentemente rápidos. No entanto, alguns desafios surgiram durante a implementação.
 
+Enfrentei dificuldades ao tentar estabelecer a conexão dos notebooks do novo prédio com os demais hosts da rede, indicando áreas que podem demandar ajustes adicionais para otimização. Além disso, a estabilidade da conexão entre os dois prédios foi impactada por problemas na configuração dos endereços IP da matriz.
+
+Apesar desses obstáculos, a experiência prática proporcionada por este projeto foi Inigualável. A resolução dos desafios encontrados permitiu um aprendizado significativo, proporcionando insights valiosos sobre a complexidade das redes e a importância da configuração precisa. Este projeto não apenas consolidou meu conhecimento teórico, mas também contribuiu para o desenvolvimento de habilidades práticas essenciais na administração de redes.
 
 link para download do Packet Tracer: https://www.packettracernetwork.com/download/download-packet-tracer.html
+
+link projeto Packet Tracer: 
