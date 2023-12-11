@@ -203,5 +203,6 @@ Apesar desses obstáculos, a experiência prática proporcionada por este projet
 
 ## PROJETO FINAL:
 
+![Captura de tela 2023-12-11 182637](https://github.com/joanacristinacs/Cisco-Packet-Tracer/assets/114433945/c3d5c16c-54b7-45d1-9444-b13558f52e39)
 
 link para download do Packet Tracer: https://www.packettracernetwork.com/download/download-packet-tracer.html
