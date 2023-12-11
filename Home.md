@@ -131,3 +131,8 @@ Os dispositivos na rede foram selecionados:
 ## Configuração dos Dispositivos
 A configuração da rede foi projetada com base na estrutura estrela, na qual os switches e os roteadores sem fio atuaram como elementos centrais para cada conjunto de classes. Os computadores foram arranjados e conectados por meio de cabos diretos, enquanto os laptops utilizaram a tecnologia Wi-Fi, conforme determinado pelo responsável da empresa EHNOIS.
 
+![image](https://github.com/joanacristinacs/Cisco-Packet-Tracer/assets/114433945/da4403e8-bad4-4fe9-a2e4-c1c9e04e76b0)
+
+PC'S (Classe A): foram configurados para a rede 20.0.0.1/8, com os IPs de 20.0.0.2 a 20.0.0.17:
+
+PC'S (Classe B): foram configurados para a rede 172.16.0.25/20 - SALA I e 172.16.0.21/24 - SALA II, com os IPs de 172.16.0.20 a 172.16.0.24:
