@@ -92,6 +92,9 @@ A execução desses testes envolveu o uso da máquina com o endereço IP 10.0.0.
 ![Captura de tela 2023-12-10 221438](https://github.com/joanacristinacs/Cisco-Packet-Tracer/assets/114433945/c9571cf4-e96a-44e8-a62b-43cdaad0a22a)
 ![Captura de tela 2023-12-10 221559](https://github.com/joanacristinacs/Cisco-Packet-Tracer/assets/114433945/b6b3f385-e717-4161-8b22-6f945968d813)
 
+## Modo simulação do Packet Tracer:
+
+
 
 ## Descrição dos resultados
 A análise dos testes de ping revelou a solidez e eficácia da rede, embora tenha sido observada uma leve perda de dados devido ao congestionamento da rede. 
@@ -114,5 +117,11 @@ Ele confia no seu trabalho, e quer comunicação total entre os dois prédios! O
 4. Realizar os testes de Ping entre todos os novos computadores e descrever os resultados (Resposta ou Tempo Esgotado).
 5. Entre em modo simulação, realize os testes de Ping entre todos os novos computadores e descrever os resultados.
 
+## Requisitos da Rede
+* 15 PCs Windows com uma placa de rede para conexão.
+* 5 notebooks Windows com uma placa de rede sem fio (Wi-Fi).
+* 2 Switch com no mínimo 8 portas para conexão Gigabit Ethernet.
+* 2 Access Point com uma porta para conexão Gigabit Ethernet.
+* 1 Roteador com no mínimo quatro placas de rede para conexão Gigabit Ethernet e uma placa para conexão fibra óptica.
 
 
