@@ -60,7 +60,7 @@ Rede 2 (Classe B): foram configurados para a rede 172.16.0.1/16, com os IPs de 1
 Rede 3 (Classe C): foram configurados para a rede 192.168.0.1/24, com os IPs de 192.168.0.1 a 192.168.0.5:
 ![Captura de tela 2023-12-10 204213](https://github.com/joanacristinacs/Cisco-Packet-Tracer/assets/114433945/c57b1779-e9a1-400c-94e3-9cfc1f98f48e)
 
-Para estabelecer a interconexão entre as três redes, empregamos um roteador, designado para atuar como gateway central. Cada rede é vinculada ao roteador por meio de portas específicas, seguindo a configuração detalhada a seguir
+Para estabelecer a interconexão entre as três redes, empregamos um roteador, designado para atuar como gateway central. Cada rede é vinculada ao roteador por meio de portas específicas, seguindo a configuração detalhada a seguir:
 
 * Roteador para a rede de classe A:
 ![Captura de tela 2023-12-10 205441](https://github.com/joanacristinacs/Cisco-Packet-Tracer/assets/114433945/f6a1a800-ae10-44b4-bb05-77a426caeb9f)
@@ -71,7 +71,10 @@ Para estabelecer a interconexão entre as três redes, empregamos um roteador, d
 * Roteador para a rede de classe C:
 ![Captura de tela 2023-12-10 205511](https://github.com/joanacristinacs/Cisco-Packet-Tracer/assets/114433945/56b4afe5-683c-43ed-bf6e-5b48e346c80b)
 
+## TESTES
+Empregamos o conhecido comando ping para avaliar a conectividade entre os computadores da rede, bem como para verificar o modo de simulação do Packet Tracer.
 
+A execução desses testes envolveu o uso da máquina com o endereço IP 10.0.0.3 para interagir com os computadores nas redes de classe A, B e C. Os resultados dessas verificações são apresentados a seguir: 
 
 
 
