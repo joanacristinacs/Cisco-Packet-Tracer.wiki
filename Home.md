@@ -75,8 +75,11 @@ Para estabelecer a interconexão entre as três redes, empregamos um roteador, d
 Empregamos o conhecido comando ping para avaliar a conectividade entre os computadores da rede, bem como para verificar o modo de simulação do Packet Tracer.
 
 A execução desses testes envolveu o uso da máquina com o endereço IP 10.0.0.3 para interagir com os computadores nas redes de classe A, B e C. Os resultados dessas verificações são apresentados a seguir: 
+![Captura de tela 2023-12-10 211649](https://github.com/joanacristinacs/Cisco-Packet-Tracer/assets/114433945/782c2d3d-877f-4255-bc84-088acbdbd0ee)
 
+![Captura de tela 2023-12-10 211706](https://github.com/joanacristinacs/Cisco-Packet-Tracer/assets/114433945/1023ec55-3227-40c0-be08-eb812d66b228)
 
+![Captura de tela 2023-12-10 214052](https://github.com/joanacristinacs/Cisco-Packet-Tracer/assets/114433945/14071fe8-e81d-4a0c-9fc7-8899d57daab2)
 
 
 
