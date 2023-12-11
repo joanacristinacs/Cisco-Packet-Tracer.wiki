@@ -166,16 +166,26 @@ Para viabilizar a comunicação entre a matriz e a filial, é necessário inclui
 Similarmente à fase inicial deste projeto, empregou-se o comando 'ping' para avaliar a conectividade entre os computadores, assim como o modo de simulação do Packet Tracer. A máquina com o endereço IP 20.0.0.3 - do Prédio 2 foi utilizada para verificar a conexão com as máquinas na rede da filial e com um computador no edifício principal. 
 
 Os resultados desses testes estão apresentados a seguir:
+* PC'S (classe A)
 
 ![Captura de tela 2023-12-11 170437](https://github.com/joanacristinacs/Cisco-Packet-Tracer/assets/114433945/fde61ebf-aeac-46ec-b018-cb20e1eb5f2d)
 ![Captura de tela 2023-12-11 170501](https://github.com/joanacristinacs/Cisco-Packet-Tracer/assets/114433945/6c128fa8-8e19-4c11-8871-0329a5d22c81)
 ![Captura de tela 2023-12-11 170522](https://github.com/joanacristinacs/Cisco-Packet-Tracer/assets/114433945/7f93f026-6367-4cb1-b64b-f0e21e248279)
 ![Captura de tela 2023-12-11 170539](https://github.com/joanacristinacs/Cisco-Packet-Tracer/assets/114433945/497748e4-6e0a-4029-b45c-271e1e8329ef)
 ![Captura de tela 2023-12-11 170552](https://github.com/joanacristinacs/Cisco-Packet-Tracer/assets/114433945/840ce7ac-3cca-4b71-b43d-b1ceb3181c7c)
+
+* LAPTOPS (classe B)
+
 ![Captura de tela 2023-12-11 170610](https://github.com/joanacristinacs/Cisco-Packet-Tracer/assets/114433945/22d9214f-ef77-4ae6-9f19-1b2eb1300a4c)
 ![Captura de tela 2023-12-11 170659](https://github.com/joanacristinacs/Cisco-Packet-Tracer/assets/114433945/e7c24818-61f0-4ab3-91d7-a69d6ae1e9fa)
 
 ## Modo simulação do Packet Tracer:
+
+https://github.com/joanacristinacs/Cisco-Packet-Tracer/assets/114433945/66dba051-ad38-4025-920a-e94b31f799a3
+
+https://github.com/joanacristinacs/Cisco-Packet-Tracer/assets/114433945/ce6b684f-5b4f-4a65-878b-e837ceb2c1ac
+
+https://github.com/joanacristinacs/Cisco-Packet-Tracer/assets/114433945/92bf8898-859f-4612-a374-6980ca6aeafe
 
 ## Descrição dos resultados
 
