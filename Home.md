@@ -151,10 +151,6 @@ PC'S (Classe B): foram configurados para a rede SALA I - 172.16.0.25/20 e SALA I
 
 Para estabelecer a interconexão entre as três redes, empregou-se um roteador designado para funcionar como gateway. Cada rede está vinculada a uma porta específica no roteador.
 
-![Captura de tela 2023-12-11 153934](https://github.com/joanacristinacs/Cisco-Packet-Tracer/assets/114433945/c039ea09-2451-433c-8f2b-88d375e35774)
-
-![Captura de tela 2023-12-11 161318](https://github.com/joanacristinacs/Cisco-Packet-Tracer/assets/114433945/feee991d-f802-42aa-b862-29f31c27936a)
-
 A integração da filial com o ambiente externo foi estabelecida por meio da configuração do endereço IP, realizada entre a filial e o provedor de serviços de internet.
 
 A conexão da matriz com o ambiente externo foi estabelecida por meio da configuração do endereço IP, realizada entre a matriz e o provedor de serviços de internet.
@@ -162,6 +158,7 @@ A conexão da matriz com o ambiente externo foi estabelecida por meio da configu
 Para viabilizar a comunicação entre a matriz e a filial, é necessário incluir as rotas nos roteadores da matriz, da filial e do provedor.
 
 ![Captura de tela 2023-12-11 161318](https://github.com/joanacristinacs/Cisco-Packet-Tracer/assets/114433945/ed6c22cb-a3a5-4828-850e-923828e328a9)
+
 ![Captura de tela 2023-12-11 161343](https://github.com/joanacristinacs/Cisco-Packet-Tracer/assets/114433945/d547fbb5-670c-4100-84e1-9aacbe87cd17)
 
 ## TESTES
@@ -169,6 +166,8 @@ Para viabilizar a comunicação entre a matriz e a filial, é necessário inclui
 Similarmente à fase inicial deste projeto, empregou-se o comando 'ping' para avaliar a conectividade entre os computadores, assim como o modo de simulação do Packet Tracer. A máquina com o endereço IP 20.0.0.3 - do Prédio 2 foi utilizada para verificar a conexão com as máquinas na rede da filial e com um computador no edifício principal. 
 
 Os resultados desses testes estão apresentados a seguir:
+
+## Modo simulação do Packet Tracer:
 
 ## Descrição dos resultados
 
