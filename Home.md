@@ -93,8 +93,12 @@ A execução desses testes envolveu o uso da máquina com o endereço IP 10.0.0.
 ![Captura de tela 2023-12-10 221559](https://github.com/joanacristinacs/Cisco-Packet-Tracer/assets/114433945/b6b3f385-e717-4161-8b22-6f945968d813)
 
 
+## Descrição dos resultados
+A análise dos testes de ping revelou a solidez e eficácia da rede, embora tenha sido observada uma leve perda de dados devido ao congestionamento da rede. 
 
+O tempo médio de resposta permaneceu baixo, indicando uma comunicação rápida e estável entre os dispositivos.
 
+O desempenho, de maneira geral, demonstrou consistência, confirmando em todos os testes que a configuração da topologia de rede está correta, assim como a implementação adequada dos endereços IP e das configurações de roteamento.
 
 # 2° Parte
 Na Empresa EHNOS, o proprietário “É o cara” gostou muito do seu trabalho e toda a rede está funcionando perfeitamente! A empresa cresceu tanto que agora tem FILIAIS! E NOVAMENTE o proprietário quer contar com você para ampliar a rede!!!
