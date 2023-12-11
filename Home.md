@@ -1,5 +1,4 @@
 
-
 <div align="center">
 
 <img src="https://camo.githubusercontent.com/6f3e5614c18d8e0c537a6e50a2d9e04eb7141fa8e49a894d79bd32cd2a7c5589/68747470733a2f2f6e6f746963696173636f6e637572736f732e636f6d2e62722f77702d636f6e74656e742f75706c6f6164732f323031382f30392f69666d612e6a7067" width="300">
@@ -103,6 +102,8 @@ O tempo médio de resposta permaneceu baixo, indicando uma comunicação rápida
 
 O desempenho, de maneira geral, demonstrou consistência, confirmando em todos os testes que a configuração da topologia de rede está correta, assim como a implementação adequada dos endereços IP e das configurações de roteamento.
 
+
+
 # 2° Parte
 Na Empresa EHNOS, o proprietário “É o cara” gostou muito do seu trabalho e toda a rede está funcionando perfeitamente! A empresa cresceu tanto que agora tem FILIAIS! E NOVAMENTE o proprietário quer contar com você para ampliar a rede!!!
 
@@ -124,4 +125,5 @@ Ele confia no seu trabalho, e quer comunicação total entre os dois prédios! O
 * 2 Access Point com uma porta para conexão Gigabit Ethernet.
 * 1 Roteador com no mínimo quatro placas de rede para conexão Gigabit Ethernet e uma placa para conexão fibra óptica.
 
-
+Os dispositivos na rede foram selecionados:
+![Captura de tela 2023-12-11 145636](https://github.com/joanacristinacs/Cisco-Packet-Tracer/assets/114433945/f06279e0-3416-4921-bfd2-6225ce96fa30)
