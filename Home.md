@@ -167,13 +167,13 @@ Similarmente à fase inicial deste projeto, empregou-se o comando 'ping' para av
 
 Os resultados desses testes estão apresentados a seguir:
 
+![Captura de tela 2023-12-11 170437](https://github.com/joanacristinacs/Cisco-Packet-Tracer/assets/114433945/fde61ebf-aeac-46ec-b018-cb20e1eb5f2d)
 ![Captura de tela 2023-12-11 170659](https://github.com/joanacristinacs/Cisco-Packet-Tracer/assets/114433945/e7c24818-61f0-4ab3-91d7-a69d6ae1e9fa)
 ![Captura de tela 2023-12-11 170610](https://github.com/joanacristinacs/Cisco-Packet-Tracer/assets/114433945/22d9214f-ef77-4ae6-9f19-1b2eb1300a4c)
 ![Captura de tela 2023-12-11 170552](https://github.com/joanacristinacs/Cisco-Packet-Tracer/assets/114433945/840ce7ac-3cca-4b71-b43d-b1ceb3181c7c)
 ![Captura de tela 2023-12-11 170539](https://github.com/joanacristinacs/Cisco-Packet-Tracer/assets/114433945/497748e4-6e0a-4029-b45c-271e1e8329ef)
 ![Captura de tela 2023-12-11 170522](https://github.com/joanacristinacs/Cisco-Packet-Tracer/assets/114433945/7f93f026-6367-4cb1-b64b-f0e21e248279)
 ![Captura de tela 2023-12-11 170501](https://github.com/joanacristinacs/Cisco-Packet-Tracer/assets/114433945/6c128fa8-8e19-4c11-8871-0329a5d22c81)
-![Captura de tela 2023-12-11 170437](https://github.com/joanacristinacs/Cisco-Packet-Tracer/assets/114433945/fde61ebf-aeac-46ec-b018-cb20e1eb5f2d)
 
 ## Modo simulação do Packet Tracer:
 
