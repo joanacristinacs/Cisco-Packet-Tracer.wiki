@@ -93,7 +93,7 @@ A execução desses testes envolveu o uso da máquina com o endereço IP 10.0.0.
 
 ## Modo simulação do Packet Tracer:
 
-
+https://github.com/joanacristinacs/Cisco-Packet-Tracer/assets/114433945/177c940b-ebd7-4fd3-a3a7-1a1253ab1f45
 
 ## Descrição dos resultados
 A análise dos testes de ping revelou a solidez e eficácia da rede, embora tenha sido observada uma leve perda de dados devido ao congestionamento da rede. 
