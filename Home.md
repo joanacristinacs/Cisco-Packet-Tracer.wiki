@@ -76,22 +76,20 @@ Empregamos o conhecido comando ping para avaliar a conectividade entre os comput
 
 A execução desses testes envolveu o uso da máquina com o endereço IP 10.0.0.3 para interagir com os computadores nas redes de classe A, B e C. Os resultados dessas verificações são apresentados a seguir: 
 * CLASSE - A
+
 ![Captura de tela 2023-12-10 211649](https://github.com/joanacristinacs/Cisco-Packet-Tracer/assets/114433945/782c2d3d-877f-4255-bc84-088acbdbd0ee)
-
 ![Captura de tela 2023-12-10 211706](https://github.com/joanacristinacs/Cisco-Packet-Tracer/assets/114433945/1023ec55-3227-40c0-be08-eb812d66b228)
-
 ![Captura de tela 2023-12-10 214052](https://github.com/joanacristinacs/Cisco-Packet-Tracer/assets/114433945/14071fe8-e81d-4a0c-9fc7-8899d57daab2)
 
 * CLASSE - B
+
 ![Captura de tela 2023-12-10 214312](https://github.com/joanacristinacs/Cisco-Packet-Tracer/assets/114433945/6f6c7b4d-830f-48a2-801c-cfb5608c4fc9)
-
 ![Captura de tela 2023-12-10 215015](https://github.com/joanacristinacs/Cisco-Packet-Tracer/assets/114433945/492cea06-d5c8-4794-8b1f-3504d4fe9bce)
-
 ![Captura de tela 2023-12-10 215354](https://github.com/joanacristinacs/Cisco-Packet-Tracer/assets/114433945/464e98aa-50f4-4c73-8996-37994644c7dd)
 
 * CLASSE - C 
-![Captura de tela 2023-12-10 221438](https://github.com/joanacristinacs/Cisco-Packet-Tracer/assets/114433945/c9571cf4-e96a-44e8-a62b-43cdaad0a22a)
 
+![Captura de tela 2023-12-10 221438](https://github.com/joanacristinacs/Cisco-Packet-Tracer/assets/114433945/c9571cf4-e96a-44e8-a62b-43cdaad0a22a)
 ![Captura de tela 2023-12-10 221559](https://github.com/joanacristinacs/Cisco-Packet-Tracer/assets/114433945/b6b3f385-e717-4161-8b22-6f945968d813)
 
 
