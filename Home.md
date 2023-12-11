@@ -46,7 +46,10 @@ Os dispositivos na rede foram selecionados.
 ![Captura de tela 2023-12-10 201254](https://github.com/joanacristinacs/Cisco-Packet-Tracer/assets/114433945/b53a44f8-0ee0-4c34-afe9-c818f1149ec6)
 
 ## Configuração dos Dispositivos
-A estrutura da rede foi concebida seguindo o paradigma do modelo estrela, em que os switches desempenharam o papel centralizador em cada conjunto de classes. Os dispositivos foram meticulosamente organizados e conectados por meio de cabos diretos, promovendo uma arquitetura eficiente para a comunicação e interação entre os elementos da rede.
+O sistema operacional: Windows 10 
+O tipo dos cabos foi cabos Ethernet Cat6 Straight-Through. 
+A estrutura da rede foi concebida seguindo o paradigma do modelo estrela, em que os switches desempenharam o papel centralizador em cada conjunto de classes.
+Os dispositivos foram meticulosamente organizados e conectados por meio de cabos diretos, promovendo uma arquitetura eficiente para a comunicação e interação entre os elementos da rede.
 
 ![Captura de tela 2023-12-10 202556](https://github.com/joanacristinacs/Cisco-Packet-Tracer/assets/114433945/578e1495-17b6-446b-9f13-4792e46399d2)
 
@@ -128,6 +131,8 @@ Os dispositivos na rede foram selecionados:
 ![Captura de tela 2023-12-11 145636](https://github.com/joanacristinacs/Cisco-Packet-Tracer/assets/114433945/f06279e0-3416-4921-bfd2-6225ce96fa30)
 
 ## Configuração dos Dispositivos
+O sistema operacional: Windows 10 
+O tipo dos cabos foi cabos Ethernet Cat6 Straight-Through. 
 A configuração da rede foi projetada com base na estrutura estrela, na qual os switches e os roteadores sem fio atuaram como elementos centrais para cada conjunto de classes. Os computadores foram arranjados e conectados por meio de cabos diretos, enquanto os laptops utilizaram a tecnologia Wi-Fi, conforme determinado pelo responsável da empresa EHNOIS.
 
 ![image](https://github.com/joanacristinacs/Cisco-Packet-Tracer/assets/114433945/da4403e8-bad4-4fe9-a2e4-c1c9e04e76b0)
