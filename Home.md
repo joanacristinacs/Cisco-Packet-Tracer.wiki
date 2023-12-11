@@ -127,3 +127,7 @@ Ele confia no seu trabalho, e quer comunicação total entre os dois prédios! O
 
 Os dispositivos na rede foram selecionados:
 ![Captura de tela 2023-12-11 145636](https://github.com/joanacristinacs/Cisco-Packet-Tracer/assets/114433945/f06279e0-3416-4921-bfd2-6225ce96fa30)
+
+## Configuração dos Dispositivos
+A configuração da rede foi projetada com base na estrutura estrela, na qual os switches e os roteadores sem fio atuaram como elementos centrais para cada conjunto de classes. Os computadores foram arranjados e conectados por meio de cabos diretos, enquanto os laptops utilizaram a tecnologia Wi-Fi, conforme determinado pelo responsável da empresa EHNOIS.
+
