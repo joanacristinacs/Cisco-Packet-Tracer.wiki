@@ -162,5 +162,8 @@ A conexão da matriz com o ambiente externo foi estabelecida por meio da configu
 
 Para viabilizar a comunicação entre a matriz e a filial, é necessário incluir as rotas nos roteadores da matriz, da filial e do provedor.
 
+![Captura de tela 2023-12-11 161318](https://github.com/joanacristinacs/Cisco-Packet-Tracer/assets/114433945/feee991d-f802-42aa-b862-29f31c27936a)
+
+![Captura de tela 2023-12-11 161318](https://github.com/joanacristinacs/Cisco-Packet-Tracer/assets/114433945/ed6c22cb-a3a5-4828-850e-923828e328a9)
 
 
