@@ -156,7 +156,11 @@ Para estabelecer a interconexão entre as três redes, empregou-se um roteador d
 
 ![Captura de tela 2023-12-11 161318](https://github.com/joanacristinacs/Cisco-Packet-Tracer/assets/114433945/feee991d-f802-42aa-b862-29f31c27936a)
 
+A integração da filial com o ambiente externo foi estabelecida por meio da configuração do endereço IP, realizada entre a filial e o provedor de serviços de internet.
 
+A conexão da matriz com o ambiente externo foi estabelecida por meio da configuração do endereço IP, realizada entre a matriz e o provedor de serviços de internet.
+
+Para viabilizar a comunicação entre a matriz e a filial, é necessário incluir as rotas nos roteadores da matriz, da filial e do provedor.
 
 
 
