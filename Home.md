@@ -195,7 +195,7 @@ O tempo médio de resposta permaneceu baixo, indicando uma comunicação estáve
 O desempenho, de forma geral, mostrou consistência, confirmando em todas as análises que a configuração da topologia de rede está correta, assim como a implementação adequada dos endereços IP.
 
 # Conclusão final
-o projeto de redes no Packet Tracer revelou um desempenho geral satisfatório na configuração das duas redes. Observou-se uma eficácia notável, com pouca perda de dados e tempos de resposta consistentemente rápidos. No entanto, alguns desafios surgiram durante a implementação.
+O projeto de redes no Packet Tracer revelou um desempenho geral satisfatório na configuração das duas redes. Observou-se uma eficácia notável, com pouca perda de dados e tempos de resposta consistentemente rápidos. No entanto, alguns desafios surgiram durante a implementação.
 
 Enfrentei dificuldades ao tentar estabelecer a conexão dos notebooks do novo prédio com os demais hosts da rede, indicando áreas que podem demandar ajustes adicionais para otimização. Além disso, a estabilidade da conexão entre os dois prédios foi impactada por problemas na configuração dos endereços IP da matriz.
 
