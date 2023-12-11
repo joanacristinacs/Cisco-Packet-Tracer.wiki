@@ -135,4 +135,12 @@ A configuração da rede foi projetada com base na estrutura estrela, na qual os
 
 PC'S (Classe A): foram configurados para a rede 20.0.0.1/8, com os IPs de 20.0.0.2 a 20.0.0.17:
 
-PC'S (Classe B): foram configurados para a rede 172.16.0.25/20 - SALA I e 172.16.0.21/24 - SALA II, com os IPs de 172.16.0.20 a 172.16.0.24:
+![Captura de tela 2023-12-11 152859](https://github.com/joanacristinacs/Cisco-Packet-Tracer/assets/114433945/da4a875b-484b-4e47-a328-e6c3838b18e3)
+
+PC'S (Classe B): foram configurados para a rede SALA I - 172.16.0.25/20 e SALA II - 172.16.0.21/24, com os IPs de 172.16.0.20 a 172.16.0.24:
+
+![Captura de tela 2023-12-11 153728](https://github.com/joanacristinacs/Cisco-Packet-Tracer/assets/114433945/89a39238-a222-438f-9b87-cfd0eaf478db)
+
+![Captura de tela 2023-12-11 153748](https://github.com/joanacristinacs/Cisco-Packet-Tracer/assets/114433945/07b4a2b3-7e35-45f7-b02e-5b1b4e3fb6d4)
+
+![Captura de tela 2023-12-11 153856](https://github.com/joanacristinacs/Cisco-Packet-Tracer/assets/114433945/7ece09ea-9548-4c42-93ea-5fcfaaf5ddcf)
