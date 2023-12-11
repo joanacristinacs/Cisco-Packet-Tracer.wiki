@@ -201,4 +201,7 @@ Enfrentei dificuldades ao tentar estabelecer a conexão dos notebooks do novo pr
 
 Apesar desses obstáculos, a experiência prática proporcionada por este projeto foi Inigualável. A resolução dos desafios encontrados permitiu um aprendizado significativo, proporcionando insights valiosos sobre a complexidade das redes e a importância da configuração precisa. Este projeto não apenas consolidou meu conhecimento teórico, mas também contribuiu para o desenvolvimento de habilidades práticas essenciais na administração de redes.
 
+## PROJETO FINAL:
+
+
 link para download do Packet Tracer: https://www.packettracernetwork.com/download/download-packet-tracer.html
