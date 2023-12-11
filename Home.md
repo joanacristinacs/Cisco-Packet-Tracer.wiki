@@ -172,3 +172,6 @@ Os resultados desses testes estão apresentados a seguir:
 ## Descrição dos resultados
 
 # Conclusão final
+
+
+link para download do Packet Tracer: https://www.packettracernetwork.com/download/download-packet-tracer.html
